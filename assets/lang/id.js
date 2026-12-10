@@ -676,7 +676,7 @@ const id = {
   // Footer
   // =========================
 
-  footer_text: "© 2026 Bayu Ariyadi | Geospatial Platform Engineering",
+  footer_text: "© 2027 Geoland | Geospatial Platform Engineering",
 };
 
 export default id;
